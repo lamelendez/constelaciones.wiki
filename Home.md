@@ -1,0 +1,2 @@
+Welcome to the constelaciones wiki!
+Respecto a la constelación Corona Australis, es interesante como a pesar de que es observada desde distintos lugares del mundo normalmente se le asocia a una "corona", y a pesar de que no es muy intensa, en compacta, cercana a la tierra (en comparación al centro de la vía lactea) y muy antigua. Sus dos estrellas más brillantes son: Alfecca Meridiana y Beta Coronae.
